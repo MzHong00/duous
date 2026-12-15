@@ -32,7 +32,7 @@ domain/todo/
 ## 규칙
 
 - 의존은 한 방향이다: `story`·`todo`·`calendar`·`message` → `workspace` → `profile`.
-- 다른 도메인의 Repository·Entity는 쓰지 않고 Service를 호출한다. Repository·Entity는 package-private으로 둔다.
+- 다른 도메인의 Repository·Entity는 쓰지 않고 Service를 호출한다. Repository는 package-private으로 둔다(Entity는 `dto/`의 `from(entity)`에서 쓰므로 public).
 - 다른 도메인은 ID로 참조한다. `@ManyToOne`은 같은 도메인 안에서만 쓴다.
 - `global`은 `domain`을, `domain`은 `agent`를 import하지 않는다.
 - 화면 개념(home, map, anniversary)은 도메인으로 만들지 않는다. 도메인 이름은 프론트 entity와 맞춘다.
