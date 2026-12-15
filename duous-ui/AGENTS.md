@@ -1,5 +1,5 @@
 # duous-ui (Next.js)
 
-@../duous-doc/common/convention.md
+@../duous-doc/README.md
 @../duous-doc/ui/convention.md
-@../duous-doc/common/workflow.md
+@../duous-doc/ui/structure.md

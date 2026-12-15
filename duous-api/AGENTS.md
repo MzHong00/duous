@@ -1,5 +1,5 @@
 # duous-api (Spring Boot)
 
-@../duous-doc/common/convention.md
+@../duous-doc/README.md
 @../duous-doc/api/convention.md
-@../duous-doc/common/workflow.md
+@../duous-doc/api/structure.md

@@ -43,7 +43,7 @@
 | DU-025 | UI의 Supabase 코드 제거                                 | ui     | Supabase 제거 | `app/api`, `server/`, `lib/supabase`, `proxy.ts` 세션 |
 | DU-026 | 데이터를 새 DB로 이전                                   | api    | Supabase 제거 |                                           |
 | DU-027 | api 배포                                                | api    | Supabase 제거 |                                           |
-| DU-028 | FSD 구조로 전환                                         | ui     | UI 구조      | `ui/structure.md`, Supabase 제거 후 진행  |
+| DU-028 | FSD 구조로 전환                                         | ui     | UI 구조      | `duous-doc/ui/structure.md`, Supabase 제거 후 진행 |
 | DU-029 | AI 에이전트(Tool Calling)                               | api·ui | AI           | 도구는 도메인 Service 호출                |
 
 ## 완료
